@@ -1,0 +1,88 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "level_5.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "level_1.tmx": {
+            "scale": 1.802455357142857,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 223.02910216718269,
+                "y": 127.8811145510836
+            }
+        },
+        "level_2.tmx": {
+            "scale": 1.802455357142857,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 223.02910216718269,
+                "y": 127.8811145510836
+            }
+        },
+        "level_3.tmx": {
+            "scale": 1.802455357142857,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 223.5839009287926,
+                "y": 127.8811145510836
+            }
+        },
+        "level_4.tmx": {
+            "scale": 1.802455357142857,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 221.36470588235295,
+                "y": 126.21671826625388
+            }
+        },
+        "level_5.tmx": {
+            "scale": 1.802455357142857,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 243.5566563467492,
+                "y": 127.32631578947368
+            }
+        },
+        "map_prototype.tmx": {
+            "scale": 1.9848214285714285,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 223.69770580296893,
+                "y": 128.22312190733243
+            }
+        },
+        "tile_prototype.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 4
+        }
+    },
+    "map.height": 16,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 28,
+    "openFiles": [
+        "map_prototype.tmx",
+        "tile_prototype.tsx",
+        "level_3.tmx",
+        "level_4.tmx",
+        "level_1.tmx",
+        "level_2.tmx",
+        "level_5.tmx"
+    ],
+    "project": "tiled.tiled-project",
+    "recentFiles": [
+        "map_prototype.tmx",
+        "tile_prototype.tsx",
+        "level_3.tmx",
+        "level_4.tmx",
+        "level_1.tmx",
+        "level_2.tmx",
+        "level_5.tmx"
+    ]
+}
